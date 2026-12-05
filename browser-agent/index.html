@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Browser Agent – Privacy Policy</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<p><a href="../">← All extensions</a></p>
+<h1>Browser Agent – Privacy Policy</h1>
+<p class="meta">Last updated: December 5, 2026</p>
+
+<p>Browser Agent is a Chrome extension that lets an AI model (Anthropic's Claude) carry out tasks you request in the current browser tab. This policy explains what data the extension handles and where it goes.</p>
+
+<h2>Summary</h2>
+<ul>
+  <li>The developer does not run any server and does not collect, receive, sell or share your data.</li>
+  <li>When you run a task, content from the active tab is sent directly from your browser to the Anthropic API using your own API key.</li>
+  <li>Settings, including your API key, are stored only on your device in Chrome's local extension storage.</li>
+</ul>
+
+<h2>Data the extension handles</h2>
+<ul>
+  <li><strong>Your Anthropic API key</strong> – entered by you in Settings and stored in <code>chrome.storage.local</code> on your device. It is sent only to <code>api.anthropic.com</code> to authenticate your requests.</li>
+  <li><strong>Settings</strong> – model choice, step limit, approval preference and site blocklist, stored locally on your device.</li>
+  <li><strong>Page content</strong> – while a task is running, the extension reads the active tab's URL, title, visible text and the labels and values of interactive elements (links, buttons, form fields) so the model can decide what to do next. This may include personal information that is visible on the page.</li>
+  <li><strong>Your task instructions</strong> – the text you type into the side panel.</li>
+</ul>
+
+<h2>How data is used and shared</h2>
+<p>Page content and your instructions are sent only to Anthropic's API (<code>https://api.anthropic.com</code>) for the sole purpose of completing the task you requested. Anthropic processes this data under its own terms and privacy policy: <a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>. The extension sends no data to the developer or to any other third party, and uses no analytics, advertising or tracking.</p>
+<p>Data is read only from the tab you are running a task in, and only while the task runs. The extension refuses to act on sites in its blocklist (by default including banking and payment sites), and asks for your approval before risky actions when that setting is on.</p>
+
+<h2>Data retention</h2>
+<p>Task conversations are kept in memory only for the duration of a task and are not saved. Settings and your API key remain in local storage until you change them, reset them, or uninstall the extension, which removes them.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li><code>sidePanel</code> – shows the extension's interface.</li>
+  <li><code>storage</code> – saves your settings locally.</li>
+  <li><code>tabs</code>, <code>scripting</code> and host access – read and interact with the page you ask the agent to work on.</li>
+</ul>
+
+<h2>Limited Use</h2>
+<p>The use of information received from Chrome APIs complies with the Chrome Web Store User Data Policy, including the Limited Use requirements. Data is not sold, not used for advertising or creditworthiness, and not used for any purpose other than the extension's single purpose of completing your requested task.</p>
+
+<h2>Changes</h2>
+<p>Updates to this policy will be posted on this page with a new “Last updated” date.</p>
+
+<h2>Contact</h2>
+<p>Questions or requests: <a href="https://github.com/AhadAutomation/extension-policies/issues">open an issue on GitHub</a>.</p>
+</body></html>
