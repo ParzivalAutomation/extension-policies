@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Usage Tracker for Claude – Privacy Policy</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<p><a href="../">← All extensions</a></p>
+<h1>Usage Tracker for Claude – Privacy Policy</h1>
+<p class="meta">Last updated: December 5, 2026</p>
+
+<p>Usage Tracker for Claude is a Chrome extension that shows your claude.ai 5-hour session and weekly usage limits in a popup, a toolbar badge and a small panel on claude.ai pages. This policy explains what data the extension handles.</p>
+
+<h2>Summary</h2>
+<ul>
+  <li>The extension talks only to <code>claude.ai</code>, to read your own usage figures. It sends no data to the developer or to any other party, and has no analytics or tracking.</li>
+  <li>Everything it stores stays in your browser.</li>
+  <li>It never reads, stores or sends your conversations, your password or your login cookies.</li>
+</ul>
+
+<h2>What the extension reads</h2>
+<p>Using the claude.ai login already in your browser, the extension requests two things from claude.ai, the same information the claude.ai usage settings page shows:</p>
+<ul>
+  <li>your list of organizations, from which it keeps only the ID of the one to track;</li>
+  <li>your usage for that organization: the percentage used of each limit and when each limit resets.</li>
+</ul>
+<p>Your browser attaches your existing claude.ai session cookies to these requests, as it does for any claude.ai page. The extension does not read or store those cookies. If the direct request fails, the extension makes the same request from inside an open claude.ai tab.</p>
+
+<h2>Data stored on your device</h2>
+<ul>
+  <li><strong>Usage data</strong> (<code>chrome.storage.local</code>): the latest usage percentages and reset times, a history of session and weekly percentages for the last 8 days (for the chart), the organization ID, which alerts were already shown, and where you placed the on-page panel.</li>
+  <li><strong>Settings</strong> (<code>chrome.storage.sync</code>): refresh interval, alert levels, badge choice and the optional organization ID override. If Chrome sync is on, Chrome syncs these between your own devices through your Google account, under <a href="https://policies.google.com/privacy">Google's privacy policy</a>. The developer never receives them.</li>
+</ul>
+
+<h2>Data retention and deletion</h2>
+<p>History older than 8 days is deleted automatically. You can clear the history at any time in the extension's settings. Uninstalling the extension removes all of its data.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li><code>storage</code> – saves your settings, the latest usage and the history.</li>
+  <li><code>alarms</code> – refreshes usage on a schedule and right after a limit resets.</li>
+  <li><code>notifications</code> – shows the usage alerts you turn on.</li>
+  <li><code>scripting</code> – fallback: requests your usage from inside an open claude.ai tab when a direct request fails.</li>
+  <li>Access to <code>https://claude.ai/*</code> – reads your usage and shows the usage panel on claude.ai. The extension runs on no other site.</li>
+</ul>
+
+<h2>Limited Use</h2>
+<p>The use of information received from Chrome APIs complies with the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+
+<h2>Not affiliated</h2>
+<p>This is an independent, unofficial extension. It is not affiliated with, endorsed by or sponsored by Anthropic. Claude is a trademark of Anthropic.</p>
+
+<h2>Changes</h2>
+<p>Updates to this policy will be posted on this page with a new “Last updated” date.</p>
+
+<h2>Contact</h2>
+<p>Questions or requests: <a href="https://github.com/ParzivalAutomation/extension-policies/issues">open an issue on GitHub</a>.</p>
+</body></html>
